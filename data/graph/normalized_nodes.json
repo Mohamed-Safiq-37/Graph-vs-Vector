@@ -1,0 +1,1675 @@
+[
+  {
+    "id": "aegon_targaryen",
+    "label": "Aegon Targaryen",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Jon Snow",
+      "Aegon"
+    ],
+    "category": "targaryen_family",
+    "description": "Aegon Targaryen, known as Jon Snow, is the child of Rhaegar and Lyanna.",
+    "search_text": "Aegon Targaryen Jon Snow Aegon Aegon Targaryen, known as Jon Snow, is the child of Rhaegar and Lyanna."
+  },
+  {
+    "id": "aerys_ii_targaryen",
+    "label": "Aerys II Targaryen",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "the Mad King",
+      "The Mad King"
+    ],
+    "category": "targaryen_family",
+    "description": "Aerys II was known as the Mad King because of his erratic and cruel behavior.",
+    "search_text": "Aerys II Targaryen the Mad King The Mad King Aerys II was known as the Mad King because of his erratic and cruel behavior."
+  },
+  {
+    "id": "alliser_thorne",
+    "label": "Alliser Thorne",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Alliser Thorne was hostile to Jon Snow from the time Jon arrived at Castle Black.",
+    "search_text": "Alliser Thorne Alliser Thorne was hostile to Jon Snow from the time Jon arrived at Castle Black."
+  },
+  {
+    "id": "arya_stark",
+    "label": "Arya Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Arya Stark is one of the children of Eddard and Catelyn.",
+    "search_text": "Arya Stark Arya Stark is one of the children of Eddard and Catelyn."
+  },
+  {
+    "id": "balon_greyjoy",
+    "label": "Balon Greyjoy",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Lord of the Iron Islands"
+    ],
+    "category": "",
+    "description": "Balon declared himself King of the Iron Islands and the North.",
+    "search_text": "Balon Greyjoy Lord of the Iron Islands Balon declared himself King of the Iron Islands and the North."
+  },
+  {
+    "id": "battle_of_blackwater_bay",
+    "label": "Battle of Blackwater Bay",
+    "types": [
+      "Event"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The battle during which Tyrion defended the city.",
+    "search_text": "Battle of Blackwater Bay The battle during which Tyrion defended the city."
+  },
+  {
+    "id": "battle_of_the_trident",
+    "label": "Battle of the Trident",
+    "types": [
+      "Event"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The battle where Robert and Rhaegar faced each other in single combat.",
+    "search_text": "Battle of the Trident The battle where Robert and Rhaegar faced each other in single combat."
+  },
+  {
+    "id": "benjen_stark",
+    "label": "Benjen Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Benjen Stark is Ned's younger brother and joined the Night's Watch.",
+    "search_text": "Benjen Stark Benjen Stark is Ned's younger brother and joined the Night's Watch."
+  },
+  {
+    "id": "bran_stark",
+    "label": "Bran Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Bran Stark is one of the children of Eddard and Catelyn.",
+    "search_text": "Bran Stark Bran Stark is one of the children of Eddard and Catelyn."
+  },
+  {
+    "id": "brandon_stark",
+    "label": "Brandon Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Eddard's older brother who died before the wedding.",
+    "search_text": "Brandon Stark Eddard's older brother who died before the wedding."
+  },
+  {
+    "id": "builders",
+    "label": "Builders",
+    "types": [
+      "Title",
+      "Character"
+    ],
+    "aliases": [],
+    "category": "night_watch",
+    "description": "One of the three orders of the Night's Watch.",
+    "search_text": "Builders One of the three orders of the Night's Watch."
+  },
+  {
+    "id": "casterly_rock",
+    "label": "Casterly Rock",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Casterly Rock is the seat of House Lannister.",
+    "search_text": "Casterly Rock Casterly Rock is the seat of House Lannister."
+  },
+  {
+    "id": "castle_black",
+    "label": "Castle Black",
+    "types": [
+      "Place"
+    ],
+    "aliases": [
+      "N/A"
+    ],
+    "category": "",
+    "description": "Castle Black is the main headquarters and seat of the Lord Commander of the Night's Watch.",
+    "search_text": "Castle Black N/A Castle Black is the main headquarters and seat of the Lord Commander of the Night's Watch."
+  },
+  {
+    "id": "catelyn_stark",
+    "label": "Catelyn Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Catelyn Stark shared a letter believing it blamed House Lannister.",
+    "search_text": "Catelyn Stark Catelyn Stark shared a letter believing it blamed House Lannister."
+  },
+  {
+    "id": "catelyn_tully",
+    "label": "Catelyn Tully",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Catelyn Stark",
+      "Lady of Winterfell"
+    ],
+    "category": "tully_family",
+    "description": "Catelyn Tully is from House Tully and married to Eddard Stark.",
+    "search_text": "Catelyn Tully Catelyn Stark Lady of Winterfell Catelyn Tully is from House Tully and married to Eddard Stark."
+  },
+  {
+    "id": "cersei_lannister",
+    "label": "Cersei Lannister",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Queen Cersei"
+    ],
+    "category": "lannister_family",
+    "description": "She was married to Robert Baratheon to secure loyalty with House Lannister.",
+    "search_text": "Cersei Lannister Queen Cersei She was married to Robert Baratheon to secure loyalty with House Lannister."
+  },
+  {
+    "id": "citadel",
+    "label": "The Citadel",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Citadel is where Samwell Tarly was sent to research the White Walkers.",
+    "search_text": "The Citadel The Citadel is where Samwell Tarly was sent to research the White Walkers."
+  },
+  {
+    "id": "city_watch",
+    "label": "City Watch",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The City Watch is commanded by Littlefinger.",
+    "search_text": "City Watch The City Watch is commanded by Littlefinger."
+  },
+  {
+    "id": "craster_s_keep",
+    "label": "Craster's Keep",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Craster's Keep is a location beyond the Wall.",
+    "search_text": "Craster's Keep Craster's Keep is a location beyond the Wall."
+  },
+  {
+    "id": "daenerys_targaryen",
+    "label": "Daenerys",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Daenerys is the child of Rhaella Targaryen.",
+    "search_text": "Daenerys Daenerys is the child of Rhaella Targaryen."
+  },
+  {
+    "id": "davos_seaworth",
+    "label": "Davos Seaworth",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "a former smuggler"
+    ],
+    "category": "",
+    "description": "Davos Seaworth supported Stannis and was knighted by him.",
+    "search_text": "Davos Seaworth a former smuggler Davos Seaworth supported Stannis and was knighted by him."
+  },
+  {
+    "id": "doran_martell",
+    "label": "Doran Martell",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "martell_family",
+    "description": "Doran is the brother of Elia Martell.",
+    "search_text": "Doran Martell Doran is the brother of Elia Martell."
+  },
+  {
+    "id": "dorne",
+    "label": "Dorne",
+    "types": [
+      "Place",
+      "House"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "Dorne is the southernmost region of the Seven Kingdoms.",
+    "search_text": "Dorne Dorne is the southernmost region of the Seven Kingdoms."
+  },
+  {
+    "id": "dragonglass",
+    "label": "Dragonglass",
+    "types": [
+      "Event",
+      "Place"
+    ],
+    "aliases": [
+      "obsidian"
+    ],
+    "category": "",
+    "description": "Sam believed it would be key to defeating the White Walkers.",
+    "search_text": "Dragonglass obsidian Sam believed it would be key to defeating the White Walkers."
+  },
+  {
+    "id": "dragonstone",
+    "label": "Dragonstone",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Dragonstone is the place associated with Rhaegar Targaryen as Prince.",
+    "search_text": "Dragonstone Dragonstone is the place associated with Rhaegar Targaryen as Prince."
+  },
+  {
+    "id": "eastwatch_by_the_sea",
+    "label": "Eastwatch-by-the-Sea",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Eastwatch-by-the-Sea is a castle of the Night's Watch located where the Wall meets the sea to the east.",
+    "search_text": "Eastwatch-by-the-Sea Eastwatch-by-the-Sea is a castle of the Night's Watch located where the Wall meets the sea to the east."
+  },
+  {
+    "id": "eddard_stark",
+    "label": "Eddard Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Ned",
+      "Lord Stark",
+      "Ned Stark"
+    ],
+    "category": "stark_family",
+    "description": "Eddard Stark retrieved his sister Lyanna at the Tower of Joy before she died.",
+    "search_text": "Eddard Stark Ned Lord Stark Ned Stark Eddard Stark retrieved his sister Lyanna at the Tower of Joy before she died."
+  },
+  {
+    "id": "edmure_tully",
+    "label": "Edmure Tully",
+    "types": [
+      "Character",
+      "Title"
+    ],
+    "aliases": [],
+    "category": "tully_family",
+    "description": "Edmure Tully fought in the armies of Robb Stark during the War of the Five Kings.",
+    "search_text": "Edmure Tully Edmure Tully fought in the armies of Robb Stark during the War of the Five Kings."
+  },
+  {
+    "id": "elia_martell",
+    "label": "Elia Martell",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Princess of Dragonstone"
+    ],
+    "category": "martell_family",
+    "description": "Elia Martell became Princess of Dragonstone through her marriage.",
+    "search_text": "Elia Martell Princess of Dragonstone Elia Martell became Princess of Dragonstone through her marriage."
+  },
+  {
+    "id": "red_wedding",
+    "label": "The Red Wedding",
+    "types": [
+      "Event"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Red Wedding was a significant event planned by key characters.",
+    "search_text": "The Red Wedding The Red Wedding was a significant event planned by key characters."
+  },
+  {
+    "id": "eyrie",
+    "label": "Eyrie",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Eyrie is where Robert and Eddard were fostered as wards.",
+    "search_text": "Eyrie The Eyrie is where Robert and Eddard were fostered as wards."
+  },
+  {
+    "id": "first_men",
+    "label": "First Men",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The old gods kept by the Stark family are from the First Men.",
+    "search_text": "First Men The old gods kept by the Stark family are from the First Men."
+  },
+  {
+    "id": "first_ranger",
+    "label": "First Ranger",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The First Ranger leads the Rangers in patrols and expeditions beyond the Wall.",
+    "search_text": "First Ranger The First Ranger leads the Rangers in patrols and expeditions beyond the Wall."
+  },
+  {
+    "id": "fist_of_the_first_men",
+    "label": "Fist of the First Men",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The location where Sam discovered the effect of dragonglass.",
+    "search_text": "Fist of the First Men The location where Sam discovered the effect of dragonglass."
+  },
+  {
+    "id": "gregor_clegane",
+    "label": "Ser Gregor Clegane",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "The Mountain"
+    ],
+    "category": "",
+    "description": "Gregor Clegane killed both children during the Sack of King's Landing.",
+    "search_text": "Ser Gregor Clegane The Mountain Gregor Clegane killed both children during the Sack of King's Landing."
+  },
+  {
+    "id": "hand_of_the_king",
+    "label": "Hand of the King",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Title held by Jon Arryn while serving Robert Baratheon.",
+    "search_text": "Hand of the King Title held by Jon Arryn while serving Robert Baratheon."
+  },
+  {
+    "id": "hardhome",
+    "label": "Hardhome",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The location where Jon Snow allowed the wildlings through the Wall.",
+    "search_text": "Hardhome The location where Jon Snow allowed the wildlings through the Wall."
+  },
+  {
+    "id": "harrenhal",
+    "label": "Harrenhal",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Location of the tournament from which Rhaegar took Lyanna.",
+    "search_text": "Harrenhal Location of the tournament from which Rhaegar took Lyanna."
+  },
+  {
+    "id": "highgarden",
+    "label": "Highgarden",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "House Tyrell's seat of power.",
+    "search_text": "Highgarden House Tyrell's seat of power."
+  },
+  {
+    "id": "horn_hill",
+    "label": "Horn Hill",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Horn Hill is the place associated with Lord Randyll Tarly.",
+    "search_text": "Horn Hill Horn Hill is the place associated with Lord Randyll Tarly."
+  },
+  {
+    "id": "hoster_tully",
+    "label": "Hoster Tully",
+    "types": [
+      "Character",
+      "Title"
+    ],
+    "aliases": [
+      "Lord Tully",
+      "Lord of Riverrun"
+    ],
+    "category": "tully_family",
+    "description": "Hoster Tully was the Lord of Riverrun and ruler of the Riverlands.",
+    "search_text": "Hoster Tully Lord Tully Lord of Riverrun Hoster Tully was the Lord of Riverrun and ruler of the Riverlands."
+  },
+  {
+    "id": "house_arryn",
+    "label": "House Arryn",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "A noble house bound by political loyalty.",
+    "search_text": "House Arryn A noble house bound by political loyalty."
+  },
+  {
+    "id": "house_baratheon",
+    "label": "House Baratheon",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "House Baratheon is a noble house joined through marriage to House Lannister.",
+    "search_text": "House Baratheon House Baratheon is a noble house joined through marriage to House Lannister."
+  },
+  {
+    "id": "house_baratheon_sigil",
+    "label": "House Baratheon Sigil",
+    "types": [
+      "Title"
+    ],
+    "aliases": [
+      "crowned black stag on a field of gold"
+    ],
+    "category": "",
+    "description": "The sigil of House Baratheon.",
+    "search_text": "House Baratheon Sigil crowned black stag on a field of gold The sigil of House Baratheon."
+  },
+  {
+    "id": "house_baratheon_words",
+    "label": "House Baratheon Words",
+    "types": [
+      "Title"
+    ],
+    "aliases": [
+      "Ours is the Fury"
+    ],
+    "category": "",
+    "description": "The official words of House Baratheon.",
+    "search_text": "House Baratheon Words Ours is the Fury The official words of House Baratheon."
+  },
+  {
+    "id": "house_frey",
+    "label": "House Frey",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "House Frey hosted Robb Stark's army for a wedding.",
+    "search_text": "House Frey House Frey hosted Robb Stark's army for a wedding."
+  },
+  {
+    "id": "house_greyjoy",
+    "label": "House Greyjoy",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "House Greyjoy's sigil is the kraken and their words are 'We Do Not Sow.'",
+    "search_text": "House Greyjoy House Greyjoy's sigil is the kraken and their words are 'We Do Not Sow.'"
+  },
+  {
+    "id": "house_lannister",
+    "label": "House Lannister",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "westerlands",
+    "description": "House Lannister of Casterly Rock is one of the wealthiest houses in the Seven Kingdoms.",
+    "search_text": "House Lannister House Lannister of Casterly Rock is one of the wealthiest houses in the Seven Kingdoms."
+  },
+  {
+    "id": "house_martell",
+    "label": "House Martell",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "House Martell experienced betrayal that led to hatred towards House Lannister.",
+    "search_text": "House Martell House Martell experienced betrayal that led to hatred towards House Lannister."
+  },
+  {
+    "id": "house_reyne",
+    "label": "House Reyne",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "House Reyne had risen against the Lannisters.",
+    "search_text": "House Reyne House Reyne had risen against the Lannisters."
+  },
+  {
+    "id": "house_stark",
+    "label": "House Stark",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "House Stark had ruled the North for thousands of years before the events of the story.",
+    "search_text": "House Stark House Stark had ruled the North for thousands of years before the events of the story."
+  },
+  {
+    "id": "house_targaryen",
+    "label": "House Targaryen",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "House Targaryen's words are 'Fire and Blood' and their sigil features a three-headed red dragon on black.",
+    "search_text": "House Targaryen House Targaryen's words are 'Fire and Blood' and their sigil features a three-headed red dragon on black."
+  },
+  {
+    "id": "house_tully",
+    "label": "House Tully",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "House Tully is the house connected to Eddard Stark and Jon Arryn.",
+    "search_text": "House Tully House Tully is the house connected to Eddard Stark and Jon Arryn."
+  },
+  {
+    "id": "house_tyrell",
+    "label": "House Tyrell",
+    "types": [
+      "House"
+    ],
+    "aliases": [
+      "Tyrell"
+    ],
+    "category": "politics",
+    "description": "House Tyrell was the second most powerful house in the Seven Kingdoms during the War of the Five Kings.",
+    "search_text": "House Tyrell Tyrell House Tyrell was the second most powerful house in the Seven Kingdoms during the War of the Five Kings."
+  },
+  {
+    "id": "iron_islands",
+    "label": "Iron Islands",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Iron Islands are the realm ruled by House Greyjoy.",
+    "search_text": "Iron Islands The Iron Islands are the realm ruled by House Greyjoy."
+  },
+  {
+    "id": "iron_throne",
+    "label": "Iron Throne",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The throne of the Seven Kingdoms that Jon is the rightful heir to.",
+    "search_text": "Iron Throne The throne of the Seven Kingdoms that Jon is the rightful heir to."
+  },
+  {
+    "id": "jaime_lannister",
+    "label": "Jaime Lannister",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Kingslayer"
+    ],
+    "category": "lannister_family",
+    "description": "Jaime is Cersei's twin brother and rumored to be the father of her children.",
+    "search_text": "Jaime Lannister Kingslayer Jaime is Cersei's twin brother and rumored to be the father of her children."
+  },
+  {
+    "id": "janos_slynt",
+    "label": "Janos Slynt",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Janos Slynt turned the City Watch against Eddard Stark.",
+    "search_text": "Janos Slynt Janos Slynt turned the City Watch against Eddard Stark."
+  },
+  {
+    "id": "jeor_mormont",
+    "label": "Jeor Mormont",
+    "types": [
+      "Character",
+      "Title"
+    ],
+    "aliases": [
+      "Lord Commander"
+    ],
+    "category": "",
+    "description": "Jeor Mormont held the rank of Lord Commander for many years.",
+    "search_text": "Jeor Mormont Lord Commander Jeor Mormont held the rank of Lord Commander for many years."
+  },
+  {
+    "id": "joanna_lannister",
+    "label": "Joanna Lannister",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "lannister_family",
+    "description": "Joanna Lannister had three children.",
+    "search_text": "Joanna Lannister Joanna Lannister had three children."
+  },
+  {
+    "id": "joffrey_baratheon",
+    "label": "Joffrey Baratheon",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Joffrey Baratheon is a character who marries Margaery Tyrell after Renly's death.",
+    "search_text": "Joffrey Baratheon Joffrey Baratheon is a character who marries Margaery Tyrell after Renly's death."
+  },
+  {
+    "id": "jon_arryn",
+    "label": "Jon Arryn",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Hand of the King"
+    ],
+    "category": "",
+    "description": "Jon Arryn was appointed as Hand of the King by Robert Baratheon.",
+    "search_text": "Jon Arryn Hand of the King Jon Arryn was appointed as Hand of the King by Robert Baratheon."
+  },
+  {
+    "id": "jon_snow",
+    "label": "Jon Snow",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "bastard son of Eddard Stark",
+      "N/A"
+    ],
+    "category": "stark_family",
+    "description": "Jon Snow became Lord Commander by a narrow margin of votes among the officers of the Watch.",
+    "search_text": "Jon Snow bastard son of Eddard Stark N/A Jon Snow became Lord Commander by a narrow margin of votes among the officers of the Watch."
+  },
+  {
+    "id": "khal_drogo",
+    "label": "Khal Drogo",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Khal Drogo killed Viserys Targaryen.",
+    "search_text": "Khal Drogo Khal Drogo killed Viserys Targaryen."
+  },
+  {
+    "id": "king",
+    "label": "King",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The title held by Robert Baratheon after being crowned.",
+    "search_text": "King The title held by Robert Baratheon after being crowned."
+  },
+  {
+    "id": "king_in_the_north",
+    "label": "King in the North",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "A title Robb Stark was proclaimed after his father's death.",
+    "search_text": "King in the North A title Robb Stark was proclaimed after his father's death."
+  },
+  {
+    "id": "king_of_the_iron_islands",
+    "label": "King of the Iron Islands",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The title declared by Balon Greyjoy.",
+    "search_text": "King of the Iron Islands The title declared by Balon Greyjoy."
+  },
+  {
+    "id": "robert_baratheon",
+    "label": "King Robert",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "King Robert is the ruler Jaime serves.",
+    "search_text": "King Robert King Robert is the ruler Jaime serves."
+  },
+  {
+    "id": "kings_landing",
+    "label": "King's Landing",
+    "types": [
+      "Place"
+    ],
+    "aliases": [
+      "Kings Landing"
+    ],
+    "category": "",
+    "description": "King's Landing was held by the Lannisters with the help of the Tyrell alliance.",
+    "search_text": "King's Landing Kings Landing King's Landing was held by the Lannisters with the help of the Tyrell alliance."
+  },
+  {
+    "id": "kingsguard",
+    "label": "Kingsguard",
+    "types": [
+      "Title",
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The order of knights to which Jaime Lannister belongs.",
+    "search_text": "Kingsguard The order of knights to which Jaime Lannister belongs."
+  },
+  {
+    "id": "lady_of_the_eyrie",
+    "label": "Lady of the Eyrie",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "A title held by Lysa Tully.",
+    "search_text": "Lady of the Eyrie A title held by Lysa Tully."
+  },
+  {
+    "id": "lannister_forces",
+    "label": "Lannister Forces",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Forces that Robb fought against in the Riverlands.",
+    "search_text": "Lannister Forces Forces that Robb fought against in the Riverlands."
+  },
+  {
+    "id": "littlefinger",
+    "label": "Littlefinger",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Petyr Baelish",
+      "Littlefinger"
+    ],
+    "category": "",
+    "description": "Littlefinger created political instability to advance his power.",
+    "search_text": "Littlefinger Petyr Baelish Littlefinger Littlefinger created political instability to advance his power."
+  },
+  {
+    "id": "loras_tyrell",
+    "label": "Loras Tyrell",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Loras Tyrell is considered one of the finest knights in the realm.",
+    "search_text": "Loras Tyrell Loras Tyrell is considered one of the finest knights in the realm."
+  },
+  {
+    "id": "lord_commander",
+    "label": "Lord Commander",
+    "types": [
+      "Title"
+    ],
+    "aliases": [
+      "N/A"
+    ],
+    "category": "",
+    "description": "Lord Commander is the title of the leader of the Night's Watch.",
+    "search_text": "Lord Commander N/A Lord Commander is the title of the leader of the Night's Watch."
+  },
+  {
+    "id": "lord_of_casterly_rock",
+    "label": "Lord of Casterly Rock",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Tywin Lannister holds the title Lord of Casterly Rock.",
+    "search_text": "Lord of Casterly Rock Tywin Lannister holds the title Lord of Casterly Rock."
+  },
+  {
+    "id": "lord_randyll_tarly",
+    "label": "Lord Randyll Tarly",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Lord Randyll Tarly is the father of Samwell Tarly.",
+    "search_text": "Lord Randyll Tarly Lord Randyll Tarly is the father of Samwell Tarly."
+  },
+  {
+    "id": "lyanna_stark",
+    "label": "Lyanna Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Lyanna Stark was betrothed to Robert Baratheon before she disappeared.",
+    "search_text": "Lyanna Stark Lyanna Stark was betrothed to Robert Baratheon before she disappeared."
+  },
+  {
+    "id": "lysa_arryn",
+    "label": "Lysa Arryn",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Lysa Arryn was associated with Littlefinger's false letter.",
+    "search_text": "Lysa Arryn Lysa Arryn was associated with Littlefinger's false letter."
+  },
+  {
+    "id": "lysa_tully",
+    "label": "Lysa Tully",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "tully_family",
+    "description": "Lysa Tully was the sister of Catelyn Tully and Edmure Tully.",
+    "search_text": "Lysa Tully Lysa Tully was the sister of Catelyn Tully and Edmure Tully."
+  },
+  {
+    "id": "mace_tyrell",
+    "label": "Mace Tyrell",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Lord Mace Tyrell"
+    ],
+    "category": "tyrell_family",
+    "description": "Mace Tyrell is the father of Margaery and Loras Tyrell.",
+    "search_text": "Mace Tyrell Lord Mace Tyrell Mace Tyrell is the father of Margaery and Loras Tyrell."
+  },
+  {
+    "id": "mance_rayder",
+    "label": "Mance Rayder",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Mance united many warring wildling clans under his banner.",
+    "search_text": "Mance Rayder Mance united many warring wildling clans under his banner."
+  },
+  {
+    "id": "margaery_tyrell",
+    "label": "Margaery Tyrell",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Margaery Tyrell was Queen of the Seven Kingdoms through three separate marriages.",
+    "search_text": "Margaery Tyrell Margaery Tyrell was Queen of the Seven Kingdoms through three separate marriages."
+  },
+  {
+    "id": "marwyn",
+    "label": "Marwyn",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Marwyn is an Archmaester at the Citadel who acknowledges the return of magic.",
+    "search_text": "Marwyn Marwyn is an Archmaester at the Citadel who acknowledges the return of magic."
+  },
+  {
+    "id": "master_at_arms",
+    "label": "Master-at-Arms",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Alliser Thorne held the title of Master-at-Arms.",
+    "search_text": "Master-at-Arms Alliser Thorne held the title of Master-at-Arms."
+  },
+  {
+    "id": "melisandre",
+    "label": "Melisandre",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "the red priestess"
+    ],
+    "category": "",
+    "description": "A sorceress who summoned a shadow creature.",
+    "search_text": "Melisandre the red priestess A sorceress who summoned a shadow creature."
+  },
+  {
+    "id": "myrcella_baratheon",
+    "label": "Myrcella Baratheon",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Myrcella is one of the children whose parentage was questioned.",
+    "search_text": "Myrcella Baratheon Myrcella is one of the children whose parentage was questioned."
+  },
+  {
+    "id": "nights_watch",
+    "label": "The Night's Watch",
+    "types": [
+      "House",
+      "Place"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "The Night's Watch is a sworn order that takes vows of celibacy and serves for life.",
+    "search_text": "The Night's Watch The Night's Watch is a sworn order that takes vows of celibacy and serves for life."
+  },
+  {
+    "id": "north",
+    "label": "The North",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The North is the vast region declared part of Balon's kingship.",
+    "search_text": "The North The North is the vast region declared part of Balon's kingship."
+  },
+  {
+    "id": "oberyn_martell",
+    "label": "Oberyn Martell",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Red Viper",
+      "Red Viper of Dorne"
+    ],
+    "category": "martell_family",
+    "description": "Oberyn Martell came to King's Landing demanding justice for his sister's murder.",
+    "search_text": "Oberyn Martell Red Viper Red Viper of Dorne Oberyn Martell came to King's Landing demanding justice for his sister's murder."
+  },
+  {
+    "id": "oldtown",
+    "label": "Oldtown",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Oldtown is the city where The Citadel is located.",
+    "search_text": "Oldtown Oldtown is the city where The Citadel is located."
+  },
+  {
+    "id": "olenna_tyrell",
+    "label": "Olenna Tyrell",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Queen of Thorns"
+    ],
+    "category": "tyrell_family",
+    "description": "Olenna Tyrell is widely regarded as the true power behind House Tyrell due to her sharp political mind.",
+    "search_text": "Olenna Tyrell Queen of Thorns Olenna Tyrell is widely regarded as the true power behind House Tyrell due to her sharp political mind."
+  },
+  {
+    "id": "petyr_baelish",
+    "label": "Petyr Baelish",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Littlefinger"
+    ],
+    "category": "",
+    "description": "Petyr Baelish, known as Littlefinger, is a character in the series.",
+    "search_text": "Petyr Baelish Littlefinger Petyr Baelish, known as Littlefinger, is a character in the series."
+  },
+  {
+    "id": "rhaegar_targaryen",
+    "label": "Prince Rhaegar Targaryen",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Rhaegar took Lyanna Stark during the rebellion.",
+    "search_text": "Prince Rhaegar Targaryen Rhaegar took Lyanna Stark during the rebellion."
+  },
+  {
+    "id": "purple_wedding",
+    "label": "Purple Wedding",
+    "types": [
+      "Event"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The event where Joffrey was poisoned.",
+    "search_text": "Purple Wedding The event where Joffrey was poisoned."
+  },
+  {
+    "id": "pyke",
+    "label": "Pyke",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Balon fell from a bridge at Pyke.",
+    "search_text": "Pyke Balon fell from a bridge at Pyke."
+  },
+  {
+    "id": "queen",
+    "label": "Queen",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Title held by Margaery Tyrell as Queen of the Seven Kingdoms.",
+    "search_text": "Queen Title held by Margaery Tyrell as Queen of the Seven Kingdoms."
+  },
+  {
+    "id": "queen_of_the_seven_kingdoms",
+    "label": "Queen of the Seven Kingdoms",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "A title held by Cersei Lannister through her marriage.",
+    "search_text": "Queen of the Seven Kingdoms A title held by Cersei Lannister through her marriage."
+  },
+  {
+    "id": "rangers",
+    "label": "Rangers",
+    "types": [
+      "Title",
+      "Character"
+    ],
+    "aliases": [],
+    "category": "night_watch",
+    "description": "Rangers are the fighters and scouts of the Night's Watch.",
+    "search_text": "Rangers Rangers are the fighters and scouts of the Night's Watch."
+  },
+  {
+    "id": "renly_baratheon",
+    "label": "Renly Baratheon",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "youngest Baratheon brother"
+    ],
+    "category": "baratheon_family",
+    "description": "Renly was considered the most charming and charismatic of the claimants.",
+    "search_text": "Renly Baratheon youngest Baratheon brother Renly was considered the most charming and charismatic of the claimants."
+  },
+  {
+    "id": "rhaella_targaryen",
+    "label": "Rhaella Targaryen",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Rhaella Targaryen is a character in the Targaryen lineage.",
+    "search_text": "Rhaella Targaryen Rhaella Targaryen is a character in the Targaryen lineage."
+  },
+  {
+    "id": "rhaenys_targaryen",
+    "label": "Rhaenys Targaryen",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "targaryen_family",
+    "description": "Rhaenys is one of the children of Elia Martell and Rhaegar Targaryen.",
+    "search_text": "Rhaenys Targaryen Rhaenys is one of the children of Elia Martell and Rhaegar Targaryen."
+  },
+  {
+    "id": "rickard_stark",
+    "label": "Rickard Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Rickard Stark was the Lord of Winterfell before his son Eddard Stark.",
+    "search_text": "Rickard Stark Rickard Stark was the Lord of Winterfell before his son Eddard Stark."
+  },
+  {
+    "id": "rickon_stark",
+    "label": "Rickon Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Rickon Stark is one of the children of Eddard and Catelyn.",
+    "search_text": "Rickon Stark Rickon Stark is one of the children of Eddard and Catelyn."
+  },
+  {
+    "id": "riverlands",
+    "label": "Riverlands",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Riverlands is a region ruled by Hoster Tully.",
+    "search_text": "Riverlands The Riverlands is a region ruled by Hoster Tully."
+  },
+  {
+    "id": "riverrun",
+    "label": "Riverrun",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Riverrun is ruled by Hoster Tully.",
+    "search_text": "Riverrun Riverrun is ruled by Hoster Tully."
+  },
+  {
+    "id": "robb_stark",
+    "label": "Robb Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Robb Stark was the leader of House Stark and a trusted bannerman of Roose Bolton.",
+    "search_text": "Robb Stark Robb Stark was the leader of House Stark and a trusted bannerman of Roose Bolton."
+  },
+  {
+    "id": "roberts_rebellion",
+    "label": "Robert's Rebellion",
+    "types": [
+      "Event"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Robert's Rebellion led to the deposition of House Targaryen.",
+    "search_text": "Robert's Rebellion Robert's Rebellion led to the deposition of House Targaryen."
+  },
+  {
+    "id": "robin_arryn",
+    "label": "Robin Arryn",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Robin Arryn is the son of Jon Arryn and Lysa Tully.",
+    "search_text": "Robin Arryn Robin Arryn is the son of Jon Arryn and Lysa Tully."
+  },
+  {
+    "id": "roose_bolton",
+    "label": "Roose Bolton",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Roose Bolton switched allegiances from House Stark to House Lannister.",
+    "search_text": "Roose Bolton Roose Bolton switched allegiances from House Stark to House Lannister."
+  },
+  {
+    "id": "sack_of_kings_landing",
+    "label": "Sack of King's Landing",
+    "types": [
+      "Event"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "An event during which Elia Martell and her children were killed.",
+    "search_text": "Sack of King's Landing An event during which Elia Martell and her children were killed."
+  },
+  {
+    "id": "samwell_tarly",
+    "label": "Sam",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Sam carried a collection of dragonglass.",
+    "search_text": "Sam Sam carried a collection of dragonglass."
+  },
+  {
+    "id": "sansa_stark",
+    "label": "Sansa Stark",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "Sansa Stark is one of the children of Eddard and Catelyn.",
+    "search_text": "Sansa Stark Sansa Stark is one of the children of Eddard and Catelyn."
+  },
+  {
+    "id": "seven_kingdoms",
+    "label": "Seven Kingdoms",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Seven Kingdoms is the realm that includes House Lannister.",
+    "search_text": "Seven Kingdoms The Seven Kingdoms is the realm that includes House Lannister."
+  },
+  {
+    "id": "shadow_tower",
+    "label": "Shadow Tower",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Shadow Tower is a castle of the Night's Watch.",
+    "search_text": "Shadow Tower The Shadow Tower is a castle of the Night's Watch."
+  },
+  {
+    "id": "small_council",
+    "label": "Small Council",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Small Council is where Cersei exercised influence.",
+    "search_text": "Small Council The Small Council is where Cersei exercised influence."
+  },
+  {
+    "id": "stannis_baratheon",
+    "label": "Stannis Baratheon",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Stannis is the rightful claim to the throne that Ned sought to support.",
+    "search_text": "Stannis Baratheon Stannis is the rightful claim to the throne that Ned sought to support."
+  },
+  {
+    "id": "stark_family",
+    "label": "Stark Family",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "stark_family",
+    "description": "The Stark family is bannermen to no one but the Iron Throne.",
+    "search_text": "Stark Family The Stark family is bannermen to no one but the Iron Throne."
+  },
+  {
+    "id": "stewards",
+    "label": "Stewards",
+    "types": [
+      "Title",
+      "Character"
+    ],
+    "aliases": [],
+    "category": "night_watch",
+    "description": "Order responsible for handling supplies, horses, and support duties.",
+    "search_text": "Stewards Order responsible for handling supplies, horses, and support duties."
+  },
+  {
+    "id": "stormlands",
+    "label": "Stormlands",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The region ruled by House Baratheon.",
+    "search_text": "Stormlands The region ruled by House Baratheon."
+  },
+  {
+    "id": "storms_end",
+    "label": "Storm's End",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Storm's End was held during a long and brutal siege.",
+    "search_text": "Storm's End Storm's End was held during a long and brutal siege."
+  },
+  {
+    "id": "sunspear",
+    "label": "Sunspear",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "politics",
+    "description": "Sunspear is the seat of House Martell in Dorne.",
+    "search_text": "Sunspear Sunspear is the seat of House Martell in Dorne."
+  },
+  {
+    "id": "talisa_maegyr",
+    "label": "Talisa Maegyr",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Talisa Maegyr is the woman Robb Stark married instead of a Frey daughter.",
+    "search_text": "Talisa Maegyr Talisa Maegyr is the woman Robb Stark married instead of a Frey daughter."
+  },
+  {
+    "id": "targaryen_dynasty",
+    "label": "Targaryen Dynasty",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The royal family to which the loyalty of Dorne was to be cemented.",
+    "search_text": "Targaryen Dynasty The royal family to which the loyalty of Dorne was to be cemented."
+  },
+  {
+    "id": "the_reach",
+    "label": "The Reach",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The most fertile and populous region of the Seven Kingdoms.",
+    "search_text": "The Reach The most fertile and populous region of the Seven Kingdoms."
+  },
+  {
+    "id": "the_realm",
+    "label": "The Realm",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The land protected by the Night's Watch.",
+    "search_text": "The Realm The land protected by the Night's Watch."
+  },
+  {
+    "id": "the_twins",
+    "label": "The Twins",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The location associated with Walder Frey.",
+    "search_text": "The Twins The location associated with Walder Frey."
+  },
+  {
+    "id": "the_wall",
+    "label": "The Wall",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "north",
+    "description": "A massive structure of ice and stone stretching across the entire northern border of the Seven Kingdoms.",
+    "search_text": "The Wall A massive structure of ice and stone stretching across the entire northern border of the Seven Kingdoms."
+  },
+  {
+    "id": "thenns",
+    "label": "Thenns",
+    "types": [
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Thenns are known as the most disciplined of the wildling groups.",
+    "search_text": "Thenns The Thenns are known as the most disciplined of the wildling groups."
+  },
+  {
+    "id": "theon_greyjoy",
+    "label": "Theon Greyjoy",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "greyjoy_family",
+    "description": "Theon Greyjoy of House Greyjoy was raised as a ward of Eddard Stark.",
+    "search_text": "Theon Greyjoy Theon Greyjoy of House Greyjoy was raised as a ward of Eddard Stark."
+  },
+  {
+    "id": "tommen_baratheon",
+    "label": "Tommen Baratheon",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Tommen Baratheon was married to Margaery Tyrell after Joffrey's death.",
+    "search_text": "Tommen Baratheon Tommen Baratheon was married to Margaery Tyrell after Joffrey's death."
+  },
+  {
+    "id": "tower_of_joy",
+    "label": "Tower of Joy",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The location where Rhaegar and Lyanna's secret marriage took place.",
+    "search_text": "Tower of Joy The location where Rhaegar and Lyanna's secret marriage took place."
+  },
+  {
+    "id": "tyrion_lannister",
+    "label": "Tyrion Lannister",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "lannister_family",
+    "description": "Tyrion arranged the destruction of Stannis's fleet using wildfire.",
+    "search_text": "Tyrion Lannister Tyrion arranged the destruction of Stannis's fleet using wildfire."
+  },
+  {
+    "id": "tywin_lannister",
+    "label": "Tywin Lannister",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "lannister_family",
+    "description": "Tywin Lannister formed a secret alliance with Roose Bolton and Walder Frey.",
+    "search_text": "Tywin Lannister Tywin Lannister formed a secret alliance with Roose Bolton and Walder Frey."
+  },
+  {
+    "id": "vale_of_arryn",
+    "label": "Vale of Arryn",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Jon Arryn was the Lord of the Vale of Arryn.",
+    "search_text": "Vale of Arryn Jon Arryn was the Lord of the Vale of Arryn."
+  },
+  {
+    "id": "viserys_targaryen",
+    "label": "Viserys Targaryen",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Viserys survived the fall of the Targaryen dynasty and fled into exile.",
+    "search_text": "Viserys Targaryen Viserys survived the fall of the Targaryen dynasty and fled into exile."
+  },
+  {
+    "id": "walder_frey",
+    "label": "Walder Frey",
+    "types": [
+      "Character",
+      "House"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "Walder Frey allied with Roose Bolton and Tywin Lannister before the Red Wedding.",
+    "search_text": "Walder Frey Walder Frey allied with Roose Bolton and Tywin Lannister before the Red Wedding."
+  },
+  {
+    "id": "war_of_the_five_kings",
+    "label": "War of Five Kings",
+    "types": [
+      "Event"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Seven Kingdoms broke apart into war after Eddard Stark's execution.",
+    "search_text": "War of Five Kings The Seven Kingdoms broke apart into war after Eddard Stark's execution."
+  },
+  {
+    "id": "warden_of_the_north",
+    "label": "Warden of the North",
+    "types": [
+      "Title"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "A title rewarded to Roose Bolton.",
+    "search_text": "Warden of the North A title rewarded to Roose Bolton."
+  },
+  {
+    "id": "water_gardens",
+    "label": "Water Gardens",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Water Gardens is where House Martell is based.",
+    "search_text": "Water Gardens The Water Gardens is where House Martell is based."
+  },
+  {
+    "id": "westerlands",
+    "label": "Westerlands",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Westerlands is ruled by House Lannister.",
+    "search_text": "Westerlands The Westerlands is ruled by House Lannister."
+  },
+  {
+    "id": "westeros",
+    "label": "Westeros",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "The Wall is located in the north of Westeros.",
+    "search_text": "Westeros The Wall is located in the north of Westeros."
+  },
+  {
+    "id": "white_walkers",
+    "label": "White Walker",
+    "types": [
+      "Character"
+    ],
+    "aliases": [],
+    "category": "",
+    "description": "A creature killed by Sam Tarly with a dragonglass dagger.",
+    "search_text": "White Walker A creature killed by Sam Tarly with a dragonglass dagger."
+  },
+  {
+    "id": "wildlings",
+    "label": "Wildlings",
+    "types": [
+      "Character"
+    ],
+    "aliases": [
+      "Free Folk"
+    ],
+    "category": "",
+    "description": "Beyond the Wall live the wildlings, also called the Free Folk.",
+    "search_text": "Wildlings Free Folk Beyond the Wall live the wildlings, also called the Free Folk."
+  },
+  {
+    "id": "winterfell",
+    "label": "Winterfell",
+    "types": [
+      "Place"
+    ],
+    "aliases": [],
+    "category": "north",
+    "description": "Winterfell is the location where Robert asked Eddard to serve as Hand.",
+    "search_text": "Winterfell Winterfell is the location where Robert asked Eddard to serve as Hand."
+  }
+]

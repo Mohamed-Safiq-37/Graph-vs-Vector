@@ -1,0 +1,6 @@
+# Frontend-only dependencies. The Dynamic tab additionally reuses the project's
+# existing src/ deps (openai, neo4j, python-dotenv from the root requirements.txt).
+streamlit>=1.32
+plotly>=5.0
+scikit-learn>=1.0
+pyvis>=0.3

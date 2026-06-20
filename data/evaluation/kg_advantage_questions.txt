@@ -1,0 +1,56 @@
+# KG-ADVANTAGE Evaluation Questions
+# 25 questions across 5 categories, each designed to highlight where Graph RAG outperforms Vector RAG.
+# Format: CATEGORY | QUESTION
+
+# ── Category 1: Multi-Hop Family Tree ───────────────────────────────────────
+# Requires tracing ≥2 relationship hops. Vector RAG struggles when the facts
+# are scattered across separate small chunks. Graph RAG traverses edges directly.
+
+MULTI_HOP_FAMILY|Who is Jon Snow's biological grandfather on his father's side?
+MULTI_HOP_FAMILY|How is Daenerys Targaryen related to Jon Snow? Trace the path through their shared ancestors.
+MULTI_HOP_FAMILY|How were Eddard Stark and Jon Arryn related to each other through marriage?
+MULTI_HOP_FAMILY|Who are all the grandchildren of Aerys II Targaryen mentioned in the passages?
+MULTI_HOP_FAMILY|Through which two women does House Tully connect to both House Stark and House Arryn?
+
+# ── Category 2: Constraint Filtering ────────────────────────────────────────
+# Requires filtering nodes by membership, role, or type. Graph RAG uses explicit
+# MEMBER_OF and HOLDS_TITLE edges; vector RAG must hope the right chunks surface.
+
+CONSTRAINT_FILTER|List every character who holds a rank or position within the Night's Watch.
+CONSTRAINT_FILTER|Which characters have a direct blood relationship to both House Stark and House Targaryen?
+CONSTRAINT_FILTER|Which houses are connected to the Iron Throne through marriage rather than conquest?
+CONSTRAINT_FILTER|Name every character who was killed by another named character in the passages, and state who killed them.
+CONSTRAINT_FILTER|List all characters who held or were elected to the title of Lord Commander of the Night's Watch.
+
+# ── Category 3: Betrayal Chain Traversal ────────────────────────────────────
+# Requires tracing a causal chain of BETRAYED edges across multiple actors.
+# Graph RAG can hop: Littlefinger → Jon Arryn → Lysa → false letter → Ned.
+# Vector RAG must assemble this chain from fragmented chunks.
+
+BETRAYAL_CHAIN|Trace the chain of events, starting from Littlefinger's first betrayal, that ultimately led to Eddard Stark's execution.
+BETRAYAL_CHAIN|Who are all the people who betrayed members of House Stark? List each person and what they did.
+BETRAYAL_CHAIN|Which single person's actions most indirectly triggered the War of the Five Kings, and what was the first action they took?
+BETRAYAL_CHAIN|How many distinct acts of betrayal connect Littlefinger to the deaths at the Red Wedding?
+BETRAYAL_CHAIN|Who conspired together to plan the Red Wedding, and what was each conspirator's specific role?
+
+# ── Category 4: Comparative Relationship ────────────────────────────────────
+# Requires comparing relationship paths across two or more entities.
+# Graph RAG surfaces parallel edges (e.g., two MARRIED edges to Rhaegar);
+# vector RAG may only retrieve one half of the comparison.
+
+COMPARATIVE|Compare how Elia Martell and Lyanna Stark each became connected to Rhaegar Targaryen, and what happened to each of them.
+COMPARATIVE|Which great house has the most marriage alliances with other great houses in the passages?
+COMPARATIVE|Compare the roles of Walder Frey and Roose Bolton at the Red Wedding — what did each person personally do?
+COMPARATIVE|Which children of Aerys II Targaryen had the most turbulent fates, and what ultimately happened to each of them?
+COMPARATIVE|Compare Jon Snow's two identities — what does his Stark blood give him, and what does his Targaryen blood give him?
+
+# ── Category 5: Organizational Hierarchy ────────────────────────────────────
+# Requires traversing MEMBER_OF and rank chains within an organization.
+# Graph RAG walks the Night's Watch command structure directly;
+# vector RAG struggles to assemble a complete ordered hierarchy from fragments.
+
+ORG_HIERARCHY|What is the full chain of command in the Night's Watch from Lord Commander down, as described in the passages?
+ORG_HIERARCHY|Who served directly under Jeor Mormont in the Night's Watch, and in what official capacity did each person serve?
+ORG_HIERARCHY|Which characters in the Night's Watch belonged to the Rangers order, and which belonged to the Stewards order?
+ORG_HIERARCHY|Who was Benjen Stark's superior in the Night's Watch chain of command, and what rank did Benjen hold?
+ORG_HIERARCHY|What happened to each of the men who held or were elected Lord Commander of the Night's Watch in the passages?
