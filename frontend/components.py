@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import Any
+import html
+from typing import Any, Callable
 
 import streamlit as st
 
@@ -10,6 +11,10 @@ from constants import METHODS, RUBRIC_DIMS, MAX_TOTAL
 
 # Max graph paths shown per method (the graph pipeline can return ~100).
 MAX_PATHS_SHOWN = 10
+
+# Fixed pixel height for answer boxes — both columns will be identical so
+# content above/below the answer stays vertically aligned.
+_ANSWER_HEIGHT = 320
 
 _CSS = """
 <style>
@@ -55,14 +60,24 @@ def _render_rubric(method: dict[str, Any], color: str) -> None:
                     text=("—" if score is None else f"{score}/2"))
 
 
+def _render_answer_scrollable(method: dict[str, Any]) -> None:
+    """Fixed-height scrollable answer box — same height on every column."""
+    answer = method.get("answer") or "_(no answer)_"
+    safe = html.escape(answer).replace("\n", "<br>")
+    st.markdown(
+        f'<div style="height:{_ANSWER_HEIGHT}px;overflow-y:auto;'
+        f'background:#0c1120;border:1px solid #1d2235;border-radius:6px;'
+        f'padding:12px 14px;font-size:0.88rem;line-height:1.6;color:#e2e8f0;">'
+        f'{safe}</div>',
+        unsafe_allow_html=True,
+    )
+
+
 def _render_evidence(method: dict[str, Any]) -> None:
     evidence = method.get("evidence") or []
     paths = method.get("graph_paths") or []
     text = method.get("evidence_text") or ""
-    n = len(evidence) or len(paths)
-    # label = f"Retrieval ({n})" if n else "Retrieval"
-    label = "Retrieval"
-    with st.expander(label, expanded=False):
+    with st.expander("Retrieval", expanded=False):
         if paths:
             shown = paths[:MAX_PATHS_SHOWN]
             caption = "Graph paths"
@@ -95,27 +110,22 @@ def _render_evidence(method: dict[str, Any]) -> None:
             st.caption(f"Documents: {', '.join(str(d) for d in doc_ids[:12])}")
 
 
-def _render_method_column(col: Any, key: str, label: str, icon: str, color: str,
-                          method: dict[str, Any], is_winner: bool) -> None:
-    with col:
-        total = method.get("total")
-        total_str = "—" if not isinstance(
-            total, int) else f"{total} / {MAX_TOTAL}"
-        trophy = " 🏆" if is_winner else ""
-        st.markdown(
-            f'<div style="border-top:3px solid {color};padding-top:6px;"></div>',
-            unsafe_allow_html=True,
-        )
-        st.metric(label=f"{icon} {label}{trophy}", value=total_str)
-        st.markdown("**Answer**")
-        st.markdown(method.get("answer") or "_(no answer)_")
-        _render_evidence(method)
-        st.markdown("**Rubric**")
-        _render_rubric(method, color)
+def render_result(
+    result: dict[str, Any],
+    viz_fns: dict[str, Callable[[], None]] | None = None,
+) -> None:
+    """Render one question's full comparison panel.
 
-
-def render_result(result: dict[str, Any]) -> None:
-    """Render one question's full comparison panel."""
+    Layout:
+      ┌──────────────────┬──────────────────┐
+      │  Vector          │  Graph           │
+      │  answer (scroll) │  answer (scroll) │
+      │  viz (optional)  │  viz (optional)  │
+      │  retrieval       │  retrieval       │
+      │  rubric          │  rubric          │
+      └──────────────────┴──────────────────┘
+      ─── Hybrid (full width) ─────────────────
+    """
     inject_css()
     st.markdown(category_chip(result.get("category", "")),
                 unsafe_allow_html=True)
@@ -129,10 +139,50 @@ def render_result(result: dict[str, Any]) -> None:
         st.info(f"📜 **Verdict** — {verdict}")
 
     winners = _winners(result)
-    cols = st.columns(3, gap="medium")
-    for col, (key, label, icon, color) in zip(cols, METHODS):
-        _render_method_column(col, key, label, icon, color,
-                              result["methods"][key], key in winners)
+    methods = result["methods"]
+
+    # ── Two columns: Vector | Graph ──────────────────────────────────────
+    vcol, gcol = st.columns(2, gap="medium")
+    for col, (key, label, icon, color) in zip([vcol, gcol], METHODS[:2]):
+        method = methods[key]
+        total = method.get("total")
+        total_str = "—" if not isinstance(total, int) else f"{total} / {MAX_TOTAL}"
+        trophy = " 🏆" if key in winners else ""
+        with col:
+            st.markdown(
+                f'<div style="border-top:3px solid {color};padding-top:6px;"></div>',
+                unsafe_allow_html=True,
+            )
+            st.metric(label=f"{icon} {label}{trophy}", value=total_str)
+            st.markdown("**Answer**")
+            _render_answer_scrollable(method)
+            # Evidence visualization injected here when running live
+            if viz_fns and key in viz_fns:
+                viz_fns[key]()
+            _render_evidence(method)
+            st.markdown("**Rubric**")
+            _render_rubric(method, color)
+
+    # ── Hybrid: full width below ─────────────────────────────────────────
+    st.divider()
+    key, label, icon, color = METHODS[2]
+    method = methods[key]
+    total = method.get("total")
+    total_str = "—" if not isinstance(total, int) else f"{total} / {MAX_TOTAL}"
+    trophy = " 🏆" if key in winners else ""
+    st.markdown(
+        f'<div style="border-top:3px solid {color};padding-top:6px;"></div>',
+        unsafe_allow_html=True,
+    )
+    st.metric(label=f"{icon} {label}{trophy}", value=total_str)
+    acol, rcol = st.columns([3, 1], gap="medium")
+    with acol:
+        st.markdown("**Answer**")
+        _render_answer_scrollable(method)
+        _render_evidence(method)
+    with rcol:
+        st.markdown("**Rubric**")
+        _render_rubric(method, color)
 
 
 def render_scoreboard(results: list[dict[str, Any]]) -> None:

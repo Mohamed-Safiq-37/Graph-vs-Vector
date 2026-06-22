@@ -182,12 +182,19 @@ div.block-container > div[data-testid="stVerticalBlock"] > div[data-testid="stHo
     box-shadow: none !important;
     padding: 0.22rem 0.65rem !important;
     min-height: 0 !important;
+    height: auto !important;
     border-radius: 4px !important;
     margin-bottom: 1px !important;
+    overflow: visible !important;
 }
 div.block-container > div > div[data-testid="stVerticalBlock"] > div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"]:first-child button:hover,
 div.block-container > div[data-testid="stVerticalBlock"] > div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"]:first-child button:hover {
     background: #1a2038 !important;
+}
+div.block-container > div > div[data-testid="stVerticalBlock"] > div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"]:first-child button > div,
+div.block-container > div[data-testid="stVerticalBlock"] > div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"]:first-child button > div {
+    height: auto !important;
+    overflow: visible !important;
 }
 div.block-container > div > div[data-testid="stVerticalBlock"] > div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"]:first-child button p,
 div.block-container > div[data-testid="stVerticalBlock"] > div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"]:first-child button p {
@@ -195,6 +202,10 @@ div.block-container > div[data-testid="stVerticalBlock"] > div[data-testid="stHo
     color: #7c89a0 !important;
     line-height: 1.4 !important;
     white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    -webkit-line-clamp: unset !important;
+    display: block !important;
 }
 
 /* ── RIGHT content panel: offset to clear fixed sidebar ─── */
@@ -240,8 +251,7 @@ def _dynamic_tab() -> None:
             cat_qs = [q for c, q in questions if c == cat]
             with st.expander(cat, expanded=False):
                 for i, q in enumerate(cat_qs):
-                    label = q if len(q) <= 65 else q[:62] + "…"
-                    if st.button(label, key=f"qbtn_{cat}_{i}", use_container_width=True):
+                    if st.button(q, key=f"qbtn_{cat}_{i}", use_container_width=True):
                         st.session_state["_q_pending"] = q
                         st.rerun()
 
@@ -280,19 +290,18 @@ def _dynamic_tab() -> None:
 
         result = st.session_state.get("dynamic_last")
         if result:
-            ui.render_result(result)
-            st.markdown("#### Evidence Visualisation")
-            vcol, gcol = st.columns(2)
-            with vcol:
-                st.caption("🔵 Vector — Embedding Space (PCA)")
-                vec = result["methods"]["vector"]
-                retrieved_ids = set(zip(
-                    vec.get("document_ids", []), vec.get("chunk_ids", [])
-                ))
+            vec = result["methods"]["vector"]
+            retrieved_ids = set(zip(
+                vec.get("document_ids", []), vec.get("chunk_ids", [])
+            ))
+
+            def _vector_viz():
                 viz.render_vector_scatter(vec.get("query_embedding"), retrieved_ids)
-            with gcol:
-                st.caption("🟢 Graph — Knowledge Subgraph")
+
+            def _graph_viz():
                 viz.render_kg_subgraph(result["methods"]["graph"].get("raw_paths", []))
+
+            ui.render_result(result, viz_fns={"vector": _vector_viz, "graph": _graph_viz})
         else:
             st.caption("Pick a question from the left and click **▶ Generate** to compare all three methods live.")
 

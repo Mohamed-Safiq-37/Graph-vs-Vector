@@ -28,6 +28,31 @@ NODE_COLORS: dict[str, str] = {
 }
 DEFAULT_NODE_COLOR = "#9aa3b2"
 
+# One color per source document — mirrors KG-Demo's PASSAGE_COLORS palette.
+DOC_COLORS: dict[str, str] = {
+    "01-stark-house": "#7dd3fc",
+    "02-lannister-house": "#fbbf24",
+    "03-targaryen-and-jon": "#c084fc",
+    "04-betrayals-and-allegiances": "#34d399",
+    "05-baratheon-and-roberts-rebellion": "#f472b6",
+    "06-nights-watch-and-the-wall": "#94a3b8",
+    "07-war-of-five-kings": "#fb923c",
+    "08-great-houses-marriages-and-politics": "#a3e635",
+    "09-stark-extended-family": "#38bdf8",
+    "10-targaryen-full-lineage": "#e879f9",
+    "11-betrayal-chains": "#f87171",
+    "12-nights-watch-hierarchy": "#4ade80",
+    "13-political-marriage-network": "#facc15",
+}
+DEFAULT_DOC_COLOR = "#9aa3b2"
+
+
+def _doc_label(doc_id: str) -> str:
+    """'01-stark-house' → 'Stark House'"""
+    parts = doc_id.split("-", 1)
+    name = parts[1] if len(parts) > 1 else doc_id
+    return name.replace("-", " ").title()
+
 
 @st.cache_data(show_spinner=False)
 def _load_nodes_lookup() -> dict[str, dict[str, Any]]:
@@ -55,7 +80,9 @@ def render_vector_scatter(
 ) -> None:
     """PCA 2-D scatter of all chunk embeddings.
 
-    Grey dots = all chunks. Blue dots = retrieved chunks. Amber star = query.
+    Chunks are coloured by source document. Retrieved chunks are larger with a
+    white ring. Dashed lines connect the query star to each retrieved chunk —
+    mirroring KG-Demo's VectorScatter component.
     """
     all_chunks = _load_all_chunks()
     if not all_chunks:
@@ -67,6 +94,7 @@ def render_vector_scatter(
 
     embeddings = np.array([c["embedding"] for c in all_chunks], dtype=np.float32)
     texts = [c["text"][:120].replace("\n", " ") + "…" for c in all_chunks]
+    doc_ids = [c["document_id"] for c in all_chunks]
     is_retrieved = [
         (c["document_id"], c["chunk_id"]) in retrieved_ids for c in all_chunks
     ]
@@ -75,60 +103,131 @@ def render_vector_scatter(
     coords = pca.fit_transform(embeddings)
     q_coords = pca.transform(np.array([query_embedding], dtype=np.float32))[0]
 
-    normal_idx = [i for i, r in enumerate(is_retrieved) if not r]
-    hit_idx = [i for i, r in enumerate(is_retrieved) if r]
-
     fig = go.Figure()
 
-    if normal_idx:
-        fig.add_trace(go.Scatter(
-            x=coords[normal_idx, 0],
-            y=coords[normal_idx, 1],
-            mode="markers",
-            marker=dict(size=5, color="#4a5568", opacity=0.45),
-            text=[texts[i] for i in normal_idx],
-            hovertemplate="%{text}<extra></extra>",
-            name="All chunks",
-        ))
-
+    # ── dashed lines from query star to each retrieved chunk (drawn first) ──
+    hit_idx = [i for i, r in enumerate(is_retrieved) if r]
     if hit_idx:
+        line_x: list = []
+        line_y: list = []
+        for i in hit_idx:
+            line_x += [float(q_coords[0]), float(coords[i, 0]), None]
+            line_y += [float(q_coords[1]), float(coords[i, 1]), None]
         fig.add_trace(go.Scatter(
-            x=coords[hit_idx, 0],
-            y=coords[hit_idx, 1],
-            mode="markers",
-            marker=dict(
-                size=11,
-                color="#3b82f6",
-                opacity=1.0,
-                line=dict(color="#e2e8f0", width=1.2),
-            ),
-            text=[texts[i] for i in hit_idx],
-            hovertemplate="%{text}<extra></extra>",
-            name="Retrieved",
+            x=line_x, y=line_y,
+            mode="lines",
+            line=dict(dash="dot", color="#f59e0b", width=1.5),
+            showlegend=False,
+            hoverinfo="skip",
         ))
 
+    # ── one trace per source document, colored like KG-Demo's PASSAGE_COLORS ──
+    for doc_id in sorted(set(doc_ids)):
+        color = DOC_COLORS.get(doc_id, DEFAULT_DOC_COLOR)
+        label = _doc_label(doc_id)
+        idx = [i for i, d in enumerate(doc_ids) if d == doc_id]
+
+        sizes = [11 if is_retrieved[i] else 5 for i in idx]
+        border_widths = [2.0 if is_retrieved[i] else 0.0 for i in idx]
+        opacities = [1.0 if is_retrieved[i] else 0.5 for i in idx]
+
+        fig.add_trace(go.Scatter(
+            x=coords[idx, 0].tolist(),
+            y=coords[idx, 1].tolist(),
+            mode="markers",
+            name=label,
+            marker=dict(
+                size=sizes,
+                color=color,
+                opacity=opacities,
+                line=dict(color="#e2e8f0", width=border_widths),
+            ),
+            text=[f"<b>{label}</b><br>{texts[i]}" for i in idx],
+            hovertemplate="%{text}<extra></extra>",
+        ))
+
+    # ── query star ──
     fig.add_trace(go.Scatter(
         x=[float(q_coords[0])],
         y=[float(q_coords[1])],
         mode="markers",
-        marker=dict(size=16, symbol="star", color="#f59e0b"),
-        name="Query",
+        marker=dict(size=18, symbol="star", color="#f59e0b", line=dict(color="#000000", width=1)),
+        name="Query ★",
         hovertemplate="Query<extra></extra>",
     ))
 
     fig.update_layout(
         title=dict(text="Embedding Space (PCA 2D)", font=dict(size=13)),
-        height=420,
+        height=460,
         showlegend=True,
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(14,17,23,1)",
         font=dict(color="#e6e8eb", size=11),
-        xaxis=dict(showgrid=False, zeroline=False, showticklabels=False, title=""),
-        yaxis=dict(showgrid=False, zeroline=False, showticklabels=False, title=""),
-        margin=dict(l=8, r=8, t=36, b=8),
-        legend=dict(bgcolor="rgba(0,0,0,0)", font=dict(size=11)),
+        xaxis=dict(
+            showgrid=False, zeroline=False, showticklabels=False,
+            title=dict(text="PCA component 1", font=dict(size=10, color="#6b7280")),
+        ),
+        yaxis=dict(
+            showgrid=False, zeroline=False, showticklabels=False,
+            title=dict(text="PCA component 2", font=dict(size=10, color="#6b7280")),
+        ),
+        margin=dict(l=48, r=8, t=36, b=36),
+        legend=dict(
+            bgcolor="rgba(14,17,23,0.8)",
+            font=dict(size=9),
+            itemsizing="constant",
+            tracegroupgap=0,
+        ),
     )
-    st.plotly_chart(fig, use_container_width=True)
+    import plotly.io as pio
+
+    fig_html = pio.to_html(fig, include_plotlyjs="cdn", config={"displayModeBar": False})
+    _vec_fs = """
+<style>
+body.vec-fs .plotly-graph-div{position:fixed!important;top:0!important;left:0!important;width:100vw!important;height:100vh!important;z-index:9998!important;background:#0e1117!important;}
+</style>
+<button id="vec-fs-btn" onclick="vecToggleFS()" title="Fullscreen"
+  style="position:fixed;top:8px;right:8px;z-index:9999;background:#1e293b;
+  border:1px solid #475569;color:#e2e8f0;width:28px;height:28px;
+  border-radius:4px;cursor:pointer;font-size:16px;padding:0;">&#x26F6;</button>
+<script>
+function _exitFS(){
+  try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){}
+  try{if(window.parent.document.fullscreenElement)window.parent.document.exitFullscreen();}catch(e){}
+}
+function _onFSChange(){
+  var pDoc;try{pDoc=window.parent.document;}catch(e){}
+  var inFS=(document.fullscreenElement)||(pDoc&&pDoc.fullscreenElement);
+  if(!inFS){
+    document.body.classList.remove("vec-fs");
+    var b=document.getElementById("vec-fs-btn");
+    if(b)b.innerHTML="&#x26F6;";
+    var e=document.querySelector(".plotly-graph-div");
+    if(e&&window.Plotly)setTimeout(function(){Plotly.Plots.resize(e);},50);
+  }
+}
+function vecToggleFS(){
+  var b=document.getElementById("vec-fs-btn");
+  var e=document.querySelector(".plotly-graph-div");
+  if(document.body.classList.contains("vec-fs")){
+    document.body.classList.remove("vec-fs");
+    b.innerHTML="&#x26F6;";
+    _exitFS();
+    if(e&&window.Plotly)setTimeout(function(){Plotly.Plots.resize(e);},50);
+  }else{
+    document.body.classList.add("vec-fs");
+    b.innerHTML="&#x2715;";
+    if(e&&window.Plotly)setTimeout(function(){Plotly.Plots.resize(e);},50);
+    var fe;try{fe=window.frameElement;}catch(err){}
+    var t=fe||document.documentElement;
+    if(t.requestFullscreen)t.requestFullscreen().catch(function(){});
+  }
+}
+document.addEventListener("fullscreenchange",_onFSChange);
+try{window.parent.document.addEventListener("fullscreenchange",_onFSChange);}catch(e){}
+</script>"""
+    fig_html = fig_html.replace("</body>", _vec_fs + "</body>")
+    components.html(fig_html, height=480, scrolling=False)
 
 
 def render_kg_subgraph(paths: list[dict[str, Any]], max_paths: int = 40) -> None:
@@ -154,7 +253,7 @@ def render_kg_subgraph(paths: list[dict[str, Any]], max_paths: int = 40) -> None
         "edges": {
             "arrows": {"to": {"enabled": True, "scaleFactor": 0.55}},
             "color": {"color": "#4a5568", "highlight": "#fbbf24"},
-            "font": {"size": 9, "color": "#94a3b8", "align": "middle"},
+            "font": {"size": 11, "color": "#ffffff", "align": "middle", "background": "#1e293b", "strokeWidth": 3, "strokeColor": "#0e1117"},
             "smooth": {"type": "continuous"},
         },
         "nodes": {"borderWidth": 1, "font": {"size": 11, "color": "#e6e8eb"}},
@@ -220,4 +319,44 @@ def render_kg_subgraph(paths: list[dict[str, Any]], max_paths: int = 40) -> None
             _add_edge(via, far_id, second_rel)
 
     html = net.generate_html()
+    _kg_fs = """
+<style>
+body.kg-fs #mynetwork{position:fixed!important;top:0!important;left:0!important;width:100vw!important;height:100vh!important;z-index:9998!important;background:#0e1117!important;}
+</style>
+<button id="kg-fs-btn" onclick="kgToggleFS()" title="Fullscreen"
+  style="position:fixed;top:8px;right:8px;z-index:9999;background:#1e293b;
+  border:1px solid #475569;color:#e2e8f0;width:28px;height:28px;
+  border-radius:4px;cursor:pointer;font-size:16px;padding:0;">&#x26F6;</button>
+<script>
+function _kgExitFS(){
+  try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){}
+  try{if(window.parent.document.fullscreenElement)window.parent.document.exitFullscreen();}catch(e){}
+}
+function _kgOnFSChange(){
+  var pDoc;try{pDoc=window.parent.document;}catch(e){}
+  var inFS=(document.fullscreenElement)||(pDoc&&pDoc.fullscreenElement);
+  if(!inFS){
+    document.body.classList.remove("kg-fs");
+    var b=document.getElementById("kg-fs-btn");
+    if(b)b.innerHTML="&#x26F6;";
+  }
+}
+function kgToggleFS(){
+  var b=document.getElementById("kg-fs-btn");
+  if(document.body.classList.contains("kg-fs")){
+    document.body.classList.remove("kg-fs");
+    b.innerHTML="&#x26F6;";
+    _kgExitFS();
+  }else{
+    document.body.classList.add("kg-fs");
+    b.innerHTML="&#x2715;";
+    var fe;try{fe=window.frameElement;}catch(err){}
+    var t=fe||document.documentElement;
+    if(t.requestFullscreen)t.requestFullscreen().catch(function(){});
+  }
+}
+document.addEventListener("fullscreenchange",_kgOnFSChange);
+try{window.parent.document.addEventListener("fullscreenchange",_kgOnFSChange);}catch(e){}
+</script>"""
+    html = html.replace("</body>", _kg_fs + "</body>")
     components.html(html, height=470, scrolling=False)
